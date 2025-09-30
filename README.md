@@ -6,6 +6,10 @@ Please visit below link for complete detail about creation of this application
 https://edu2skill.wordpress.com/course/react-with-vite-custom-css/setting-up-environment-react-vite-customcss/
 ```
 
+<br />
+<br />
+<br />
+
 # How to Run this repo's code
 
 ## Step 1; Download the code
